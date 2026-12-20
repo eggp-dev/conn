@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.9.1 — Preview · 2026-12-20
+
+- Fix Conn Desktop freezing when interactive Codex CLI probes terminal modes at startup. Keep the existing desktop browser target and avoid the syntax minification that left xterm's mode-query handler with an undefined variable.
+- Add a regression using the production desktop bundling settings. It checks both mode replies and that later terminal output remains visible.
+
+한국어: Codex CLI를 실행할 때 터미널 모드 조회로 Conn 데스크톱 화면이 멈추던 문제를 수정했습니다. 배포와 같은 빌드 설정에서 조회 응답과 이후 화면 출력을 검증합니다.
+
 ## 0.9.0 — Preview · 2026-10-26
 
 - Add **Reduce environment checks**, off by default. The local owner can explicitly reduce environment-only review for one exact connection in the current session for 15 minutes, with a visible target-unverified countdown and Stop control. The decision stays in memory and cannot be created or extended by an agent.
