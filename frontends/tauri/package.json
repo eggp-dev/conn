@@ -1,11 +1,12 @@
 {
   "name": "conn-desktop",
   "private": true,
-  "version": "0.9.0",
+  "version": "0.9.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "svelte-check --threshold error && vite build",
+    "test:terminal-bundle": "node tests/terminal-mode-query.mjs",
     "tauri": "node scripts/tauri.mjs"
   },
   "dependencies": {

@@ -174,6 +174,7 @@ jobs:
         working-directory: tests/collaboration
       - run: cargo build --locked -p conn-web -p conn
       - run: npm run build:web
+      - run: npm run test:terminal-bundle -w conn-desktop
       - run: npm run test:checkpoint -w @conn/ui
       - run: npm run test:app-lifetime -w @conn/ui
       - run: npm run test:collaboration
